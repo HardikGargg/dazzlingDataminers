@@ -1,0 +1,11 @@
+,value
+total sensitivity S,2.6742446282218673
+n,110920.0
+S / n,2.4109670286890258e-05
+min s_i/S,3.375387713695379e-06
+median s_i/S,6.791517513477689e-06
+max s_i/S,8.268795976256223e-05
+max / median,12.175181702538339
+share of S in top 1% of rows,0.04473427287933536
+worst alpha (median over runs),1.1419405302238919
+worst alpha (max over runs),1.1904135957815336

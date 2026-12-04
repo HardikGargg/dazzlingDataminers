@@ -1,0 +1,6 @@
+model,test RMSE,test R2,fit time (s)
+least squares (MLE),2.1135,0.4775,1.027
+ridge / MAP (lambda=1),2.1135,0.4775,0.085
+PCR (k=107),2.1135,0.4775,3.0255
+PCR (k=10),2.4141,0.3183,1.9558
+mean only,2.9241,-0.0001,0.0004

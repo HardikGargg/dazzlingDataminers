@@ -1,0 +1,195 @@
+{
+  "T_full": 1.0330534000004263,
+  "opt": 492166.59014363954,
+  "full_rmse": 2.113526072940904,
+  "full_r2": 0.4775237303368943,
+  "n": 110920,
+  "d": 108,
+  "n_test": 27681,
+  "lam_best": 1,
+  "k_best": 107,
+  "pick_within_1pct": {
+    "uniform": 5000,
+    "length-squared": 5000,
+    "gaussian sketch": 10000,
+    "sparse sketch": 10000,
+    "coreset": 5000
+  },
+  "m_chosen": 5000,
+  "base_test_gap": 0.0067298628084948575,
+  "size": {
+    "cleaned (midterm)": {
+      "rows": 141247,
+      "columns": 38,
+      "cells": 5367386
+    },
+    "usable, encoded": {
+      "rows": 138601,
+      "columns": 107,
+      "cells": 14830307
+    },
+    "train": {
+      "rows": 110920,
+      "columns": 108,
+      "cells": 11979360
+    },
+    "test": {
+      "rows": 27681,
+      "columns": 108,
+      "cells": 2989548
+    }
+  },
+  "models": [
+    {
+      "model": "least squares (MLE)",
+      "test RMSE": 2.1135,
+      "test R2": 0.4775,
+      "fit time (s)": 1.027
+    },
+    {
+      "model": "ridge / MAP (lambda=1)",
+      "test RMSE": 2.1135,
+      "test R2": 0.4775,
+      "fit time (s)": 0.085
+    },
+    {
+      "model": "PCR (k=107)",
+      "test RMSE": 2.1135,
+      "test R2": 0.4775,
+      "fit time (s)": 3.0255
+    },
+    {
+      "model": "PCR (k=10)",
+      "test RMSE": 2.4141,
+      "test R2": 0.3183,
+      "fit time (s)": 1.9558
+    },
+    {
+      "model": "mean only",
+      "test RMSE": 2.9241,
+      "test R2": -0.0001,
+      "fit time (s)": 0.0004
+    }
+  ],
+  "speedup": {
+    "uniform": {
+      "1000": 122.69042755349481,
+      "5000": 37.688923750471595,
+      "20000": 9.922710594567539
+    },
+    "length-squared": {
+      "1000": 104.13844758068815,
+      "5000": 33.42133290198726,
+      "20000": 9.816166856712528
+    },
+    "gaussian sketch": {
+      "1000": 0.5888995046205564,
+      "5000": 0.12311548302755788,
+      "20000": 0.03020668138424323
+    },
+    "sparse sketch": {
+      "1000": 25.444665024641044,
+      "5000": 18.553401580467426,
+      "20000": 7.8481607536308315
+    },
+    "coreset": {
+      "1000": 12.774247557814101,
+      "5000": 9.918899663950326,
+      "20000": 5.369300415802631
+    }
+  },
+  "at_chosen": {
+    "uniform": {
+      "rmse": 2.13453,
+      "r2": 0.46709,
+      "t_total": 0.02741,
+      "gap_train": 0.01921,
+      "gap_test": 0.02684,
+      "param_diff": 0.11754,
+      "excess_rmse": 0.021003927059095595
+    },
+    "length-squared": {
+      "rmse": 2.13319,
+      "r2": 0.46776,
+      "t_total": 0.03091,
+      "gap_train": 0.01748,
+      "gap_test": 0.02555,
+      "param_diff": 0.33659,
+      "excess_rmse": 0.0196639270590957
+    },
+    "gaussian sketch": {
+      "rmse": 2.13617,
+      "r2": 0.46627,
+      "t_total": 8.39093,
+      "gap_train": 0.02315,
+      "gap_test": 0.02841,
+      "param_diff": 0.12432,
+      "excess_rmse": 0.02264392705909568
+    },
+    "sparse sketch": {
+      "rmse": 2.13744,
+      "r2": 0.46563,
+      "t_total": 0.05568,
+      "gap_train": 0.02187,
+      "gap_test": 0.02964,
+      "param_diff": 0.22136,
+      "excess_rmse": 0.023913927059095563
+    },
+    "coreset": {
+      "rmse": 2.12602,
+      "r2": 0.47133,
+      "t_total": 0.10414999999999999,
+      "gap_train": 0.01221,
+      "gap_test": 0.01867,
+      "param_diff": 0.11416,
+      "excess_rmse": 0.0124939270590958
+    }
+  },
+  "gap_ratio": {
+    "500": 1.1814532814698335,
+    "1000": 1.4183673469387754,
+    "2000": 1.5480337078651685,
+    "5000": 1.5733005733005734,
+    "10000": 1.20694259012016,
+    "20000": 1.233644859813084
+  },
+  "sens": {
+    "total sensitivity S": 2.6742446282218677,
+    "n": 110920.0,
+    "S / n": 2.4109670286890258e-05,
+    "min s_i/S": 3.375387713695379e-06,
+    "median s_i/S": 6.791517513477689e-06,
+    "max s_i/S": 8.268795976256223e-05,
+    "max / median": 12.17518170253834,
+    "share of S in top 1% of rows": 0.0447342728793353,
+    "worst alpha (median over runs)": 1.141940530223892,
+    "worst alpha (max over runs)": 1.1904135957815336
+  },
+  "slopes": {
+    "coreset": {
+      "plot 3 gap_train": -1.136,
+      "plot 5 param_diff": -0.615
+    },
+    "uniform": {
+      "plot 3 gap_train": -1.147,
+      "plot 5 param_diff": -0.69
+    }
+  },
+  "row_norms": {
+    "median ||row||^2": 98.56001238337744,
+    "max / median": 13.566432477430846,
+    "rows above 10 x median": 113.0,
+    "share of ||D||_F^2 in top 1% rows": 0.0478176145880763,
+    "uniform p_i": 9.015506671474935e-06,
+    "max length-squared p_i": 9.959908427736126e-05
+  },
+  "excess_1000": {
+    "uniform": 0.11450392705909573,
+    "length-squared": 0.09249392705909587,
+    "gaussian sketch": 0.12303392705909566,
+    "sparse sketch": 0.11785392705909592,
+    "coreset": 0.08999392705909592
+  },
+  "build_ratio_coreset_uniform": 3.7997081357168914,
+  "pcr10_loss": 0.3005739270590957
+}

@@ -1,0 +1,20 @@
+{
+  "T_full": 1.0330534000004263,
+  "opt": 492166.59014363954,
+  "full_rmse": 2.113526072940904,
+  "full_r2": 0.4775237303368943,
+  "n": 110920,
+  "d": 108,
+  "n_test": 27681,
+  "lam_best": 1,
+  "k_best": 107,
+  "pick_within_1pct": {
+    "uniform": 5000,
+    "length-squared": 5000,
+    "gaussian sketch": 10000,
+    "sparse sketch": 10000,
+    "coreset": 5000
+  },
+  "m_chosen": 5000,
+  "base_test_gap": 0.0067298628084948575
+}

@@ -2,6 +2,10 @@
 
 CSE558 Data Science, Monsoon 2026, IIIT-Delhi. Midterm project.
 
+> **End-term project (scalable training):** see [`endterm/`](endterm/README.md). It reuses this cleaning
+> and this split, fits least squares to the reporting delay, and compares length-squared sampling, Gaussian
+> and sparse sketches and a sensitivity coreset against uniform sampling. Slides are in `endterm/slides/`.
+
 We parse and clean the raw NUFORC UFO sighting reports, split them 80/20 into an
 exploration set and a confirmation set (seed 42), explore the exploration set, and run
 hypothesis tests on the confirmation set. The two problem statements are:
